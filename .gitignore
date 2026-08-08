@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Excel temp files
+~$*.xlsx
+
+# IDE
+.vscode/
+.idea/
+
+# PyInstaller
+*.exe
